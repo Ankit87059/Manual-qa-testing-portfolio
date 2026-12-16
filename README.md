@@ -15,7 +15,7 @@ This repository contains my practical software testing work using the SauceDemo 
 
 | File / Folder | Description |
 |---|---|
-| `SauceDemo-Test-Cases.xlsx' | Manual test cases with test data, expected results, actual results, and execution status. |
+| `SauceDemo-Test-Cases.xlsx` | Manual test cases with test data, expected results, actual results, and execution status. |
 | `Test-Summary-Report.md` | Overview of testing objectives, scope, execution results, and identified defects. |
 | `Bug-Reports/` | Detailed bug reports documenting identified application defects. |
 
