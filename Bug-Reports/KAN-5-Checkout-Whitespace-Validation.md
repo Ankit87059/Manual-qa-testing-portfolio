@@ -44,4 +44,4 @@ A screen recording demonstrating the issue is attached to Jira issue KAN-5.
 
 ## Impact
 
-Users can proceed through checkout without providing meaningful customer information, indicating inadequate input validation.
+The checkout form allows whitespace-only values to pass customer-information validation. The impact on final order completion has not yet been established.
